@@ -1,0 +1,169 @@
+{
+    "common": {
+        "loading": "جار التحميل...",
+        "error": "حدث خطأ",
+        "success": "تم بنجاح",
+        "save": "حفظ التغييرات",
+        "cancel": "إلغاء",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "actions": "إجراءات",
+        "search": "بحث...",
+        "create": "إنشاء",
+        "confirm_delete": "هل أنت متأكد؟",
+        "preview": "معاينة",
+        "file_hint": "PNG, JPG أو JPEG (بحد أقصى 10 ميجابايت)"
+    },
+    "nav": {
+        "home": "الرئيسية",
+        "analyze": "تحليل",
+        "plants": "النباتات",
+        "diseases": "الأمراض",
+        "dashboard": "لوحة التحكم",
+        "users": "المستخدمين",
+        "ai_providers": "موفرو الذكاء الاصطناعي",
+        "subscriptions": "الاشتراكات",
+        "settings": "الإعدادات",
+        "admin_panel": "لوحة الإدارة",
+        "login": "تسجيل الدخول",
+        "logout": "تسجيل الخروج"
+    },
+    "admin": {
+        "search_placeholder": "بحث في البيانات...",
+        "notification": "إشعارات",
+        "dashboard": {
+            "title": "تحليلات النظام",
+            "subtitle": "أداء المنصة ونشاط المستخدمين في الوقت الفعلي",
+            "total_users": "إجمالي المستخدمين",
+            "plant_species": "أنواع النباتات",
+            "disease_catalog": "كتالوج الأمراض",
+            "ai_predictions": "توقعات الذكاء الاصطناعي",
+            "prediction_activity": "نشاط التنبؤ",
+            "health_distribution": "توزيع الصحة",
+            "healthy": "سليم",
+            "infected": "مصاب",
+            "unknown": "غير معروف",
+            "user_growth": "نمو المستخدمين",
+            "subscription_mix": "توزيع الاشتراكات",
+            "last_7_days": "آخر 7 أيام",
+            "last_30_days": "آخر 30 يوم"
+        },
+        "users": {
+            "title": "إدارة المستخدمين",
+            "subtitle": "مراقبة وإدارة أدوار الوصول للمنصة",
+            "search_placeholder": "بحث عن مستخدمين...",
+            "add_user": "إضافة مستخدم جديد",
+            "columns": {
+                "user": "المستخدم",
+                "role": "الدور",
+                "status": "الحالة",
+                "actions": "إجراءات"
+            },
+            "status": {
+                "active": "نشط",
+                "inactive": "غير نشط"
+            }
+        },
+        "plants": {
+            "title": "إدارة كتالوج النباتات",
+            "subtitle": "إدارة الأنواع المتاحة في محرك التعريف",
+            "search_placeholder": "البحث عن الأنواع...",
+            "add_new": "إضافة نوع جديد",
+            "add": "إضافة نبات جديد",
+            "edit": "تعديل النبات",
+            "label_name": "الاسم",
+            "label_scientific": "الاسم العلمي",
+            "label_image": "رابط الصورة",
+            "label_desc": "الوصف",
+            "add_success": "تمت إضافة النبات بنجاح",
+            "update_success": "تم تحديث النبات بنجاح",
+            "delete_success": "تم حذف النبات بنجاح",
+            "delete_confirm": "هل أنت متأكد من حذف هذا النبات؟"
+        },
+        "diseases": {
+            "title": "إدارة المقالات",
+            "subtitle": "إنشاء وتنظيم مقالات ذكاء الأمراض",
+            "search_placeholder": "البحث عن المقالات...",
+            "add_new": "مقالة جديدة",
+            "add": "مقالة جديدة",
+            "edit": "تعديل المقالة",
+            "add_success": "تمت إضافة المقالة بنجاح",
+            "update_success": "تم تحديث المقالة بنجاح",
+            "delete_success": "تم حذف المقالة بنجاح"
+        },
+        "subscriptions": {
+            "title": "إدارة الاشتراكات",
+            "subtitle": "مراقبة الإيرادات وانتقالات طبقات المستخدمين",
+            "revenue": "الإيرادات الشهرية",
+            "active_pro": "مستخدمو برو النشطون",
+            "pending": "تجديد معلق",
+            "search": "البحث عن الاشتراكات...",
+            "columns": {
+                "email": "بريد المستخدم",
+                "plan": "الباقة",
+                "status": "الحالة",
+                "renewal": "تاريخ التجديد"
+            },
+            "tiers": {
+                "Basic": "أساسي",
+                "Pro": "برو",
+                "Enterprise": "المؤسسات"
+            },
+            "status": {
+                "Active": "نشط",
+                "Expired": "منتهي",
+                "Pending": "معلق"
+            }
+        },
+        "ai": {
+            "title": "موفرو الذكاء الاصطناعي",
+            "subtitle": "إدارة محركات الذكاء الاصطناعي الخارجية ونقاط النهاية",
+            "add_engine": "إضافة محرك",
+            "status": "الحالة",
+            "connected": "متصل",
+            "offline": "غير متصل",
+            "auth": "المصادقة",
+            "api_key_set": "تم تعيين مفتاح API",
+            "test_connection": "اختبار الاتصال"
+        }
+    },
+    "home": {
+        "hero_title": "اكتشف أمراض النباتات بدقة الذكاء الاصطناعي",
+        "hero_subtitle": "احمِ محصولك باستخدام أداتنا التشخيصية المتقدمة. قم برفع صورة واحصل على توصيات علاجية فورية.",
+        "cta_analyze": "ابدأ التحليل الآن",
+        "cta_browse": "تصفح كتالوج الأمراض",
+        "feature_instant": "تحليل فوري",
+        "feature_instant_desc": "احصل على النتائج في أقل من ثانيتين بفضل الشبكات العصبية.",
+        "feature_deep": "تشخيص عميق",
+        "feature_deep_desc": "تقارير مفصلة تشمل نسب الثقة والمحفزات البيئية.",
+        "feature_treatment": "خطط علاجية",
+        "feature_treatment_desc": "توصيات تعافي بيولوجية وكيميائية خطوة بخطوة."
+    },
+    "analyze": {
+        "title": "تشخيص أمراض النبات",
+        "subtitle": "ارفع صورة واضحة لورقة النبات المصابة للتشخيص الفوري",
+        "drag_drop": "اسحب وأفلت أو انقر للرفع",
+        "analyzing": "الذكاء الاصطناعي يحلل...",
+        "run_analysis": "تشغيل التحليل",
+        "result_title": "نتائج التحليل",
+        "confidence": "نسبة الثقة",
+        "condition": "الحالة المكتشفة",
+        "treatment": "العلاج الموصى به",
+        "analyze_another": "تحليل نبات آخر",
+        "success_toast": "اكتمل التحليل!",
+        "error_toast": "فشل في تحليل الصورة",
+        "plant_species": "نوع النبات",
+        "placeholder": "ستظهر نتائج التوقعات هنا بعد إجراء التحليل."
+    },
+    "auth": {
+        "welcome": "مرحباً بعودتك",
+        "sign_in_subtitle": "سجل الدخول لإدارة صحة نباتاتك",
+        "email": "البريد الإلكتروني",
+        "password": "كلمة المرور",
+        "remember_me": "تذكرني",
+        "forgot_password": "نسيت كلمة المرور؟",
+        "sign_in": "تسجيل الدخول",
+        "no_account": "ليس لديك حساب؟",
+        "register": "سجل الآن"
+    }
+}

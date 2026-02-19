@@ -1,0 +1,42 @@
+{
+  "common": {
+    "login": "Login",
+    "logout": "Logout",
+    "dashboard": "Dashboard",
+    "home": "Home",
+    "analyze": "Analyze",
+    "plants": "Plants",
+    "diseases": "Diseases",
+    "settings": "Settings",
+    "search": "Search...",
+    "viewDetails": "View Details",
+    "remove": "Remove",
+    "close": "Close"
+  },
+  "home": {
+    "heroTitle": "Detect Plant Diseases with AI precision",
+    "heroSubtitle": "Protect your harvest with our advanced AI diagnostic tool. Upload a photo and get instant treatment recommendations for over 50+ plant species.",
+    "ctaStart": "Start Analysis Now",
+    "ctaCatalog": "Browse Disease Catalog",
+    "feature1Title": "Instant Analysis",
+    "feature1Desc": "Get results in under 2 seconds powered by state-of-the-art neural networks.",
+    "feature2Title": "Deep Diagnostics",
+    "feature2Desc": "Detailed reports including confidence scores and environmental triggers.",
+    "feature3Title": "Treatment Plans",
+    "feature3Desc": "Step-by-step biological and chemical recovery recommendations."
+  },
+  "analyze": {
+    "title": "Plant Disease Diagnostic",
+    "subtitle": "Upload a clear photo of the affected plant leaf for instant diagnosis",
+    "dropzoneText": "Drag & drop or Click to upload",
+    "dropzoneHint": "PNG, JPG or JPEG (Max 10MB)",
+    "runButton": "Run Analysis",
+    "analyzing": "AI is analyzing...",
+    "resultTitle": "Analysis Results",
+    "plantSpecies": "Plant Species",
+    "confidence": "Confidence",
+    "detectedCondition": "Detected Condition",
+    "recommendedTreatment": "Recommended Treatment",
+    "analyzeAnother": "Analyze Another Plant"
+  }
+}

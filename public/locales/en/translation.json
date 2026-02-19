@@ -1,0 +1,169 @@
+{
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "success": "Success",
+        "save": "Save Changes",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "actions": "Actions",
+        "search": "Search...",
+        "create": "Create",
+        "confirm_delete": "Are you sure?",
+        "preview": "Preview",
+        "file_hint": "PNG, JPG or JPEG (Max 10MB)"
+    },
+    "nav": {
+        "home": "Home",
+        "analyze": "Analyze",
+        "plants": "Plants",
+        "diseases": "Diseases",
+        "dashboard": "Dashboard",
+        "users": "Users",
+        "ai_providers": "AI Providers",
+        "subscriptions": "Subscriptions",
+        "settings": "Settings",
+        "admin_panel": "Admin Panel",
+        "login": "Login",
+        "logout": "Logout"
+    },
+    "admin": {
+        "search_placeholder": "Search data...",
+        "notification": "Notifications",
+        "dashboard": {
+            "title": "System Analytics",
+            "subtitle": "Real-time platform performance and user activity",
+            "total_users": "Total Users",
+            "plant_species": "Plant Species",
+            "disease_catalog": "Disease Catalog",
+            "ai_predictions": "AI Predictions",
+            "prediction_activity": "Prediction Activity",
+            "health_distribution": "Health Distribution",
+            "healthy": "Healthy",
+            "infected": "Infected",
+            "unknown": "Unknown",
+            "user_growth": "User Growth",
+            "subscription_mix": "Subscription Mix",
+            "last_7_days": "Last 7 Days",
+            "last_30_days": "Last 30 Days"
+        },
+        "users": {
+            "title": "User Management",
+            "subtitle": "Monitor and manage platform access roles",
+            "search_placeholder": "Search users...",
+            "add_user": "Add New User",
+            "columns": {
+                "user": "User",
+                "role": "Role",
+                "status": "Status",
+                "actions": "Actions"
+            },
+            "status": {
+                "active": "Active",
+                "inactive": "Inactive"
+            }
+        },
+        "plants": {
+            "title": "Plant Catalog Management",
+            "subtitle": "Manage the species available in the identification engine",
+            "search_placeholder": "Search species...",
+            "add_new": "Add New Species",
+            "add": "Add New Plant",
+            "edit": "Edit Plant",
+            "label_name": "Name",
+            "label_scientific": "Scientific Name",
+            "label_image": "Image URL",
+            "label_desc": "Description",
+            "add_success": "Plant added successfully",
+            "update_success": "Plant updated successfully",
+            "delete_success": "Plant deleted successfully",
+            "delete_confirm": "Are you sure you want to delete this plant?"
+        },
+        "diseases": {
+            "title": "Article Management",
+            "subtitle": "Create and curate disease intelligence articles",
+            "search_placeholder": "Search articles...",
+            "add_new": "New Article",
+            "add": "New Article",
+            "edit": "Edit Article",
+            "add_success": "Article added successfully",
+            "update_success": "Article updated successfully",
+            "delete_success": "Article deleted successfully"
+        },
+        "subscriptions": {
+            "title": "Subscription Management",
+            "subtitle": "Monitor revenue and user tier transitions",
+            "revenue": "Monthly Revenue",
+            "active_pro": "Active Pro Users",
+            "pending": "Pending Renewals",
+            "search": "Search subscriptions...",
+            "columns": {
+                "email": "User Email",
+                "plan": "Plan",
+                "status": "Status",
+                "renewal": "Renewal Date"
+            },
+            "tiers": {
+                "Basic": "Basic",
+                "Pro": "Pro",
+                "Enterprise": "Enterprise"
+            },
+            "status": {
+                "Active": "Active",
+                "Expired": "Expired",
+                "Pending": "Pending"
+            }
+        },
+        "ai": {
+            "title": "AI Providers",
+            "subtitle": "Manage external AI engines and API endpoints",
+            "add_engine": "Add Engine",
+            "status": "Status",
+            "connected": "Connected",
+            "offline": "Offline",
+            "auth": "Auth",
+            "api_key_set": "API Key Set",
+            "test_connection": "Test Connection"
+        }
+    },
+    "home": {
+        "hero_title": "Detect Plant Diseases with AI precision",
+        "hero_subtitle": "Protect your harvest with our advanced AI diagnostic tool. Upload a photo and get instant treatment recommendations.",
+        "cta_analyze": "Start Analysis Now",
+        "cta_browse": "Browse Disease Catalog",
+        "feature_instant": "Instant Analysis",
+        "feature_instant_desc": "Get results in under 2 seconds powered by neural networks.",
+        "feature_deep": "Deep Diagnostics",
+        "feature_deep_desc": "Detailed reports including confidence scores and triggers.",
+        "feature_treatment": "Treatment Plans",
+        "feature_treatment_desc": "Step-by-step biological and chemical recommendations."
+    },
+    "analyze": {
+        "title": "Plant Disease Diagnostic",
+        "subtitle": "Upload a clear photo of the affected plant leaf for instant diagnosis",
+        "drag_drop": "Drag & drop or Click to upload",
+        "analyzing": "AI is analyzing...",
+        "run_analysis": "Run Analysis",
+        "result_title": "Analysis Results",
+        "confidence": "Confidence",
+        "condition": "Detected Condition",
+        "treatment": "Recommended Treatment",
+        "analyze_another": "Analyze Another Plant",
+        "success_toast": "Analysis complete!",
+        "error_toast": "Failed to analyze image",
+        "plant_species": "Plant Species",
+        "placeholder": "Prediction results will appear here after analysis."
+    },
+    "auth": {
+        "welcome": "Welcome Back",
+        "sign_in_subtitle": "Sign in to manage your plant health",
+        "email": "Email Address",
+        "password": "Password",
+        "remember_me": "Remember me",
+        "forgot_password": "Forgot password?",
+        "sign_in": "Sign In",
+        "no_account": "Don't have an account?",
+        "register": "Register now"
+    }
+}
